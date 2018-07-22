@@ -11,5 +11,8 @@ Refactorings are a usual practice during software development At the physical le
 ## Our Goal
 Conceive a generic diff algorithm that precisely identify refactoring-related changes
 
+### Main Contributions
+IDiff provides results with higher precision if compared to a generic Diff tool, without drastic reduction of recall IDiff employs efficient algorithms for detecting the optimal content-based similarity amongst files Different visualizations(pairwise and multiple) and according to different perspectives(similarities and differences). The use of iterative granularity reduction to conciliate precision and efficiency
+
 ***
 
